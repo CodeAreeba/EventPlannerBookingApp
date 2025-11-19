@@ -1,0 +1,61 @@
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# IntelliJ / Android Studio files
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Log files
+*.log
+
+# Android specific
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firebase
+google-services.json
+firebase-debug.log
+crashlytics-build.properties
+crashlytics.properties
+
+# Firebase Emulator
+firebase/
+*.cache
+
+# Keystore files (very important - NEVER commit these)
+*.jks
+*.keystore
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Generated APK/AAB files
+*.apk
+*.ap_
+*.aab
+
+# Jetpack Compose (if used)
+*.cache/
+
+# Kotlin build cache
+.kotlin/
+
+# NDK
+obj/
+*.so
+
+# Signing files
+signing.properties
+
+# Misc
+*.orig
